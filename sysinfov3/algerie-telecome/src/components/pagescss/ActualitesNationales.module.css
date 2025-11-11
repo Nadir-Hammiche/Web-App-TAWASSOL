@@ -1,0 +1,323 @@
+/* Main section */
+.newsSection {
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 0; /* Plus de padding vertical */
+  font-family: "Roboto", sans-serif;
+  box-sizing: border-box;
+  max-width: 1300px; /* Centre le contenu pour plus d'espace blanc */
+}
+
+/* Ensure no white space at the top of the page */
+body,
+html {
+  margin: 0;
+  padding: 0;
+}
+
+/* Carousel */
+.carouselContainer {
+  margin-bottom: 80px; /* Plus d'espace en bas */
+  position: relative;
+  overflow: hidden;
+  border-radius: 0;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* Ombre conservée */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border-radius: 30%;
+}
+
+.carouselItem {
+  position: relative;
+  transition: opacity 0.5s ease-in-out;
+  width: 100%;
+}
+
+.carouselItem img {
+  width: 100%;
+  max-height: 400px; /* Réduit pour équilibrer l'espace */
+  object-fit: cover;
+  transition: transform 0.8s ease;
+  display: block;
+}
+
+.carouselItem:hover img {
+  transform: scale(1.05); /* Animation conservée */
+}
+
+/* News section */
+.hseNewsSection h2 {
+  color: #0057b8;
+  font-size: 2rem; /* Plus grand pour clarté */
+  margin: 40px 0; /* Plus d'espace */
+  padding-bottom: 10px;
+  border-bottom: 2px solid #eaeaea;
+  position: relative;
+  text-align: center;
+}
+
+.hseNewsSection h2::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 2px;
+  background-color: #00a6eb;
+}
+
+.hseNewsCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); /* Cartes plus larges */
+  gap: 40px; /* Plus d'espace entre cartes */
+  margin-bottom: 80px; /* Plus d'espace en bas */
+  width: 100%;
+  padding: 0 20px; /* Centrage léger */
+  box-sizing: border-box;
+}
+
+.newsCard {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Ombre conservée */
+  transition: transform 0.3s ease; /* Animation conservée */
+  width: 100%;
+  margin: 0;
+}
+
+.newsCard:hover {
+  transform: translateY(-5px); /* Animation conservée */
+}
+
+.newsImg {
+  height: 180px; /* Hauteur conservée mais équilibrée */
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.newsImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease; /* Animation conservée */
+}
+
+.newsCard:hover .newsImg img {
+  transform: scale(1.05); /* Animation conservée */
+}
+
+.newsDate {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: rgba(0, 87, 184, 0.8);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+/* News content */
+.newsContent {
+  padding: 30px; /* Plus de padding pour aérer */
+}
+
+.newsContent h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 1.4rem; /* Plus grand pour lisibilité */
+  line-height: 1.5;
+}
+
+.newsContent p {
+  color: #666;
+  font-size: 1rem; /* Plus grand */
+  margin-bottom: 20px;
+  line-height: 1.7; /* Plus d'espacement */
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* Limite à 2 lignes */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.btnMore {
+  background-color: transparent;
+  border: 1px solid #00a6eb;
+  color: #00a6eb;
+  padding: 10px 20px; /* Bouton plus grand */
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.btnMore:hover {
+  background-color: #00a6eb;
+  color: white;
+}
+
+/* Modal Overlay */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal Container */
+.modal {
+  background: white;
+  padding: 50px; /* Plus de padding pour aérer */
+  border-radius: 8px;
+  width: 90%;
+  max-width: 900px; /* Plus large pour plus d'espace */
+  max-height: 80vh; /* Plus de place */
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Ombre conservée */
+}
+
+/* Close Button */
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #333;
+}
+
+.closeButton:hover {
+  color: #ff0000;
+}
+
+/* Modal Content */
+.modalContent {
+  margin-top: 20px;
+  padding: 30px; /* Plus de padding */
+  background: #f9f9f9;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05); /* Ombre conservée */
+}
+
+/* Styling for the full summary paragraph */
+.modalContent p {
+  margin: 0;
+  font-size: 1.15rem; /* Plus grand */
+  line-height: 1.8; /* Plus d'espacement */
+  color: #444;
+  font-family: "Roboto", sans-serif;
+}
+
+/* Styling for the "Résumé Complet:" label */
+.modalContent strong {
+  color: #333;
+  font-size: 1.3rem;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #0064a0;
+  padding-bottom: 5px;
+}
+
+/* Load More Button */
+.loadMoreButton {
+  display: block;
+  margin: 50px auto;
+  background-color: #00a6eb;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.loadMoreButton:hover {
+  background-color: #0088c2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .carouselItem img {
+    max-height: 350px;
+  }
+
+  .hseNewsCards {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .carouselItem img {
+    max-height: 300px;
+  }
+
+  .hseNewsCards {
+    grid-template-columns: 1fr; /* Une colonne pour simplicité */
+    gap: 25px;
+    padding: 0 10px;
+  }
+
+  .hseNewsSection h2 {
+    font-size: 1.8rem;
+  }
+
+  .modal {
+    padding: 40px;
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .carouselItem img {
+    max-height: 200px;
+  }
+
+  .hseNewsCards {
+    gap: 20px;
+    padding: 0 5px;
+  }
+
+  .newsImg {
+    height: 150px;
+  }
+
+  .newsContent h3 {
+    font-size: 1.3rem;
+  }
+
+  .newsContent p {
+    font-size: 0.95rem;
+  }
+
+  .btnMore {
+    font-size: 0.9rem;
+    padding: 8px 15px;
+  }
+
+  .modal {
+    padding: 30px;
+    max-width: 95%;
+  }
+
+  .modalContent {
+    padding: 20px;
+  }
+}

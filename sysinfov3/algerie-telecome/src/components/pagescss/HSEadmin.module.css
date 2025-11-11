@@ -1,0 +1,312 @@
+
+/* HSEAdmin.module.css */
+
+/* Reset de base */
+.hseAdminContainer, /* Container principal du HSEAdmin */
+.hseAdminContainer * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hseAdminContainer body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4; /* Vous pouvez également retirer cela si cela ne convient pas dans le contexte */
+    color: #000000;
+}
+
+/* Autres styles... */
+
+.hseAdminContainer {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+/* En-tête */
+.adminHeader {
+    background-color: #004080;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.adminHeader h1 {
+    font-size: 24px;
+}
+
+.adminActions {
+    display: flex;
+    gap: 10px;
+}
+
+.btnPublish,
+.btnPreview {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btnPublish:hover,
+.btnPreview:hover {
+    background-color: #0056b3;
+}
+
+/* Navigation */
+.adminNavigation {
+    background-color: #f8f9fa;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.adminNavigation button {
+    background-color: transparent;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-radius: 5px;
+}
+
+.adminNavigation button.active {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.adminNavigation button:hover {
+    background-color: #e9ecef;
+}
+
+/* Contenu principal */
+.adminContent {
+    flex: 1;
+    padding: 20px;
+}
+
+.dashboardSection,
+.statsSection,
+.alerteSection,
+.actualitesSection,
+.documentsSection,
+.videosSection {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.dashboardWidgets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.widget {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.widgetIcon {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.widgetContent h3 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.widgetContent p {
+    color: #666;
+}
+
+.recentActivity {
+    margin-top: 30px;
+}
+
+.activityList {
+    list-style: none;
+}
+
+.activityList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.activityList li:last-child {
+    border-bottom: none;
+}
+
+.activityText {
+    flex: 1;
+}
+
+.activityTime {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Formulaires */
+.editForm {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.formGroup {
+    margin-bottom: 15px;
+}
+
+.formGroup label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formGroup input,
+.formGroup textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.formActions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btnSave,
+.btnCancel {
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btnSave {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.btnSave:hover {
+    background-color: #218838;
+}
+
+.btnCancel {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btnCancel:hover {
+    background-color: #c82333;
+}
+
+/* Tableaux */
+.contentTable {
+    margin-top: 20px;
+}
+
+.contentTable table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.contentTable th,
+.contentTable td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.contentTable th {
+    background-color: #f8f9fa;
+}
+
+.actionsCell {
+    display: flex;
+    gap: 10px;
+}
+
+.btnEdit,
+.btnDelete {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.btnEdit {
+    color: #007bff;
+}
+
+.btnDelete {
+    color: #dc3545;
+}
+
+.btnEdit:hover,
+.btnDelete:hover {
+    opacity: 0.8;
+}
+
+/* Alerte */
+.alertePreview {
+    margin-top: 20px;
+}
+
+.alertBox {
+    background-color: #fff3cd;
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.alertIcon {
+    color: #856404;
+}
+
+/* Vidéos */
+.videoPreviewCell {
+    text-align: center;
+}
+
+.videoThumbnail {
+    display: inline-block;
+    position: relative;
+}
+
+.videoThumbnail i {
+    font-size: 24px;
+    color: #007bff;
+}
+
+.videoLink {
+    display: none;
+}

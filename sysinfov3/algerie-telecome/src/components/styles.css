@@ -1,0 +1,542 @@
+/* styles.css */
+
+/* Styles pour le header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 15px; /* Reduced padding to fit larger logos */
+  background-color: #2556a2;
+  width: 100%;
+  height: 80px;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.header-logo-left {
+  height: 70px; /* Max height within 80px header */
+  width: auto;
+  max-width: 250px; /* Increased for larger display */
+  object-fit: contain;
+  margin-left: 5px; /* Reduced margin */
+}
+
+.header-logo-right {
+  height: 70px; /* Max height within 80px header */
+  width: auto;
+  max-width: 250px; /* Increased for larger display */
+  object-fit: contain;
+  margin-right: 5px; /* Reduced margin */
+  cursor: pointer;
+}
+
+/* Styles pour la navigation */
+nav {
+  display: flex;
+  gap: 40px; /* Reduced from 60px to save space */
+  z-index: 4;
+}
+
+/* Styles pour chaque élément de navigation */
+.nav-item {
+  position: relative;
+  cursor: pointer;
+  padding: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-item:hover {
+  text-decoration: underline;
+}
+
+/* Styles pour le dropdown */
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border: 1px solid #ddd;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown li {
+  padding: 10px;
+  cursor: pointer;
+  color: #333;
+}
+
+.dropdown li:hover {
+  background-color: #1f28a3;
+  color: white;
+}
+
+/* Styles pour le contenu principal */
+.main-content {
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  z-index: 3;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Styles pour le footer */
+.footer {
+  background-color: #2556a2;
+  color: white;
+  padding: 20px;
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  width: 100%;
+}
+
+.footer-section {
+  flex-basis: 22%;
+  margin-right: 30px;
+}
+
+.footer-section h3 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}
+
+.footer-section a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+.footer-logo {
+  margin-right: 20px;
+  width: 80px;
+  height: auto;
+}
+
+.account-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.account-icon:hover {
+  transform: scale(1.1);
+}
+
+.user-menu {
+  position: relative;
+}
+
+.menu-dropdown {
+  position: absolute;
+  right: -55px;
+  top: 40px;
+  background: linear-gradient(to right, #ececec, #777c79);
+  border-radius: 5px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  z-index: 9999;
+}
+
+.menu-dropdown button {
+  background: linear-gradient(to right, #76e87a, #317850);
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  border-radius: 5px;
+  transition: background 0.3s ease, transform 0.2s ease-in-out;
+}
+
+.menu-dropdown button:hover {
+  background: linear-gradient(to right, #717171, #0f1f17);
+  transform: scale(1.05);
+}
+
+.menu-dropdown .logout-btn {
+  background: linear-gradient(to right, #ec717e, #e73950);
+}
+
+.menu-dropdown .logout-btn:hover {
+  background: linear-gradient(to right, #717171, #0f1f17);
+}
+
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Reduced from 15px to save space */
+}
+
+/* Message Icon */
+.message-icon {
+  position: relative;
+  cursor: pointer;
+  color: white;
+}
+
+.msg-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 3px 6px;
+  border-radius: 50%;
+}
+
+/* Messages Dropdown */
+.messages-dropdown {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  width: 250px;
+  padding: 10px;
+  z-index: 10;
+}
+
+.messages-container {
+  max-height: 150px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: white;
+}
+
+.message-item {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+  transition: background 0.2s;
+  color: #333; /* Added: Default text color for visibility */
+}
+
+.message-item:last-child {
+  border-bottom: none;
+}
+
+.message-item:hover {
+  background: #f0f0f0;
+}
+
+/* Keep button styles unchanged */
+.all-messages-btn {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.all-messages-btn:hover {
+  background: #0056b3;
+}
+
+/* Message Popup */
+.message-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  max-width: 90%;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  overflow-y: auto;
+  max-height: 80vh;
+  z-index: 1000;
+}
+
+.message-popup-content {
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.message-popup h3 {
+  margin-bottom: 10px;
+}
+
+.close-popup-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Logout section */
+.logout-section {
+  display: flex;
+  align-items: center;
+}
+
+.logout-icon {
+  cursor: pointer;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.logout-icon:hover {
+  color: #ff4444;
+}
+/* Style for the home icon in the nav */
+.home-icon {
+  cursor: pointer;
+  color: white; /* Matches nav-item text color */
+  font-size: 24px; /* Matches the size of FaEnvelope and FaSignOutAlt */
+  transition: color 0.3s ease; /* Consistent with logout-icon transition */
+  display: flex;
+  align-items: center;
+  padding: 10px; /* Matches nav-item padding for consistency */
+}
+
+.home-icon:hover {
+  color: #ddd; /* Subtle hover effect, similar to nav-item underline but for icons */
+  text-decoration: none; /* No underline, as it's an icon */
+}
+
+/* Ensure the nav items and home icon align properly */
+nav > * {
+  display: flex;
+  align-items: center;
+}
+
+/* Responsive adjustment for smaller screens */
+@media (max-width: 768px) {
+  .home-icon {
+    font-size: 20px; /* Slightly smaller on mobile, matching other adjustments */
+    padding: 8px; /* Adjust padding for smaller screens */
+  }
+
+  nav {
+    gap: 20px; /* Reduce gap on mobile to save space */
+  }
+}
+/* styles.css */
+
+/* Message/Notification Icons (shared styling) */
+.message-icon {
+  position: relative;
+  margin: 0 15px;
+  cursor: pointer;
+  color: #000000;
+}
+
+.msg-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: #ff4444;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 0.8em;
+}
+
+.messages-container {
+  padding: 10px;
+}
+
+.message-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.message-item:hover {
+  background: #f5f5f5;
+}
+
+.message-item h3 {
+  margin: 0;
+  font-size: 1.1em;
+  color: #333;
+}
+
+.message-item p {
+  margin: 5px 0 0;
+  font-size: 0.9em;
+  color: #666;
+}
+
+.all-messages-btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 0 0 5px 5px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.all-messages-btn:hover {
+  background: #0056b3;
+}
+
+/* Modal Overlay (shared between message and notification modals) */
+.message-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Message/Notification Modal Content (shared styling) */
+.message-modal-content {
+  background: #ffffff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  position: relative;
+  animation: slideIn 0.3s ease-out;
+}
+
+.message-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.message-modal-body h2 {
+  margin: 0;
+  font-size: 1.8em;
+  color: #333;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+}
+
+.message-modal-details {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.message-modal-details p {
+  margin: 10px 0;
+  font-size: 1em;
+  color: #555;
+}
+
+.message-modal-details strong {
+  color: #000;
+  font-weight: 600;
+}
+
+.message-modal-close-btn {
+  background: #ff4444;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 500;
+  margin-top: 15px;
+  align-self: flex-end;
+  transition: background 0.3s ease;
+}
+
+.message-modal-close-btn:hover {
+  background: #cc0000;
+}
+
+/* Specific styling for notification photo */
+.notification-modal-photo {
+  max-width: 100%;
+  height: auto;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+/* Slide-in Animation */
+@keyframes slideIn {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,598 @@
+/* Presentation.module.css */
+.presentationContainer {
+  font-family: "Roboto", sans-serif;
+  color: #333;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Styles généraux de sections */
+section {
+  padding: 60px 20px;
+  margin-bottom: 20px;
+}
+
+.presentation h1,
+.presentation h2,
+.presentation h3 {
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.presentation h1 {
+  font-size: 2.5rem;
+}
+
+.presentation h2 {
+  font-size: 2rem;
+  text-align: center;
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.presentation h2:after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #2330e6; /* Couleur d'Algérie Télécom */
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.presentation .highlight {
+  color: #2330e6;
+}
+
+.presentation a {
+  color: #2330e6;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.presentation a:hover {
+  color: #2330e6;
+  text-decoration: underline;
+}
+
+/* Section Hero */
+.heroSection {
+  display: flex;
+  align-items: center;
+  min-height: 500px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e9edf2 100%);
+  padding: 0;
+  position: relative;
+}
+
+.heroContent {
+  flex: 1;
+  padding: 60px;
+  z-index: 2;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.heroImage {
+  flex: 1;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 50% 20% / 10% 40%;
+}
+
+.heroImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.heroSection:hover .heroImage img {
+  transform: scale(1.05);
+}
+
+.ctaButton {
+  padding: 12px 24px;
+  background-color: #2330e6;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  background-color: #2330e6;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(230, 51, 18, 0.3);
+}
+
+/* Section de bienvenue */
+.welcomeSection {
+  background-color: #fff;
+}
+
+.welcomeContent {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.welcomeText {
+  flex: 1;
+}
+
+.welcomeText p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.welcomeImage {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.welcomeImage img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.welcomeImage:hover img {
+  transform: scale(1.05);
+}
+
+/* Section Chiffres clés - Carrousel */
+.achievementsSection {
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.achievementsCarousel {
+  position: relative;
+  height: 200px;
+  margin-top: 40px;
+}
+
+.achievementCard {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.achievementCard.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.achievementNumber {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2330e6;
+  margin-bottom: 10px;
+}
+
+.achievementText {
+  font-size: 1.2rem;
+}
+
+.carouselIndicators {
+  display: flex;
+  justify-content: center;
+  margin-top: 160px;
+  gap: 10px;
+}
+
+.indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #ddd;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.indicator.active {
+  background-color: #2330e6;
+}
+
+/* Section Organisation */
+.organizationSection {
+  background-color: #fff;
+}
+
+.orgCards {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.orgCard {
+  flex: 1;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.orgCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.orgCard .icon {
+  font-size: 2rem;
+  color: #2330e6;
+  margin-bottom: 20px;
+}
+
+.orgLink {
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+/* Section Resources */
+.resourcesSection {
+  background-color: #f9f9f9;
+}
+
+.resourcesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.resourceItem {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.resourceItem:hover {
+  transform: translateY(-5px);
+}
+
+.resourceIcon {
+  font-size: 2rem;
+  color: #2330e6;
+  margin-bottom: 15px;
+}
+
+.resourceLink {
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+/* Section Communication - AMÉLIORÉE */
+.communicationSection {
+  background-color: #fff;
+}
+
+.communicationContent {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.communicationText {
+  flex: 1;
+}
+
+.communicationList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.communicationList li {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.communicationList i {
+  color: #2330e6;
+  margin-right: 15px;
+  width: 20px;
+}
+
+.communicationImage {
+  flex: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  max-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.communicationImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Section Valeurs */
+.valuesSection {
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.valuesIntro {
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.valueItem {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.valueItem:hover {
+  transform: translateY(-5px);
+}
+
+.valueIcon {
+  font-size: 2rem;
+  color: #2330e6;
+  margin-bottom: 15px;
+}
+
+.valuesLinks {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.valuesLink {
+  display: inline-block;
+  font-weight: 500;
+  padding: 10px 20px;
+  background-color: #f0f0f0;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.valuesLink:hover {
+  background-color: #e5e5e5;
+  text-decoration: none;
+}
+
+/* Section Participation - AMÉLIORÉE */
+.participationSection {
+  background-color: #fff;
+}
+
+.participationContent {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.participationText {
+  flex: 1;
+}
+
+.participationList {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.participationList li {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.participationList i {
+  color: #1a49e2;
+  margin-right: 15px;
+  width: 20px;
+}
+
+.participationLink {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.participationImage {
+  flex: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  max-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.participationImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Section Opportunités */
+.opportunitiesSection {
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.opportunitiesIntro {
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.opportunitiesContent {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.opportunityCard {
+  display: block;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.opportunityCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+}
+
+.opportunityIcon {
+  font-size: 2rem;
+  color: #134ce9;
+  margin-bottom: 15px;
+}
+
+.opportunityLink {
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: 500;
+  color: #133bee;
+}
+
+/* Responsive adjustments - AMÉLIORÉES */
+@media (max-width: 992px) {
+  .heroSection,
+  .welcomeContent,
+  .orgCards,
+  .communicationContent,
+  .participationContent {
+    flex-direction: column;
+  }
+
+  .heroContent,
+  .welcomeText,
+  .welcomeImage,
+  .communicationText,
+  .communicationImage,
+  .participationText,
+  .participationImage {
+    flex: none;
+    width: 100%;
+  }
+
+  .heroContent {
+    padding: 40px 20px;
+  }
+
+  .welcomeImage,
+  .communicationImage,
+  .participationImage {
+    margin-top: 30px;
+    max-width: 100%;
+    max-height: 300px;
+  }
+  
+  .communicationImage img,
+  .participationImage img {
+    height: auto;
+    max-height: 300px;
+  }
+
+  .orgCard {
+    margin-bottom: 20px;
+  }
+
+  .valuesLinks {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .welcomeImage,
+  .communicationImage,
+  .participationImage {
+    max-height: 250px;
+  }
+  
+  .communicationImage img,
+  .participationImage img {
+    max-height: 250px;
+  }
+}
+
+@media (max-width: 576px) {
+  .resourcesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .welcomeImage,
+  .communicationImage,
+  .participationImage {
+    max-height: 200px;
+  }
+  
+  .communicationImage img,
+  .participationImage img {
+    max-height: 200px;
+  }
+  
+  section {
+    padding: 40px 15px;
+  }
+  
+  .heroContent {
+    padding: 30px 15px;
+  }
+}

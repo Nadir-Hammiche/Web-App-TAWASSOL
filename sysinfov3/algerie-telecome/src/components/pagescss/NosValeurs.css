@@ -1,0 +1,290 @@
+/* ValuesPage.css */
+/* CSS avec préfixe "at-" pour éviter les conflits avec vos styles existants */
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Styles spécifiques à la page des valeurs */
+.at-values-page {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: linear-gradient(135deg, #fdffff 0%, #fdfffd 100%);
+
+}
+/* Styles pour l'image */  
+.at-image-container {  
+    width: 100%;  
+    margin-bottom: 40px; /* Espace après l'image */  
+  }  
+  
+  .at-values-image {  
+    width: 100%;  
+    height: auto;   
+    object-fit: cover; /* Pour s'assurer que l'image remplit l'espace sans se déformer */  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optionnel: ajoute une ombre */  
+  }  
+.at-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Main Content */
+.at-main-content {
+  padding: 20px 0;
+}
+
+/* Introduction */
+.at-intro {
+  max-width: 800px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.at-intro h2 {
+  font-size: 2.5rem;
+  color: #1b5e20;
+  margin-bottom: 10px;
+}
+
+.at-intro h3 {
+  font-size: 1.8rem;
+  color: #1b5e20;
+  margin-bottom: 20px;
+}
+
+.at-intro p {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+/* Featured Value Section */
+.at-featured-section {
+  margin-bottom: 60px;
+}
+
+.at-featured-value {
+  border-radius: 12px;
+  padding: 40px;
+  transition: all 0.5s ease;
+  margin-bottom: 20px;
+}
+
+.at-featured-content {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.at-icon-container {
+  background-color: white;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.at-icon-container i {
+  font-size: 48px;
+}
+
+.at-featured-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.at-featured-text h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.at-featured-text p {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* Value Indicators */
+.at-value-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.at-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #ccc;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.at-indicator.at-active {
+  width: 30px;
+  border-radius: 10px;
+  background-color: #1b5e20;
+}
+
+/* Values Grid */
+.at-values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-bottom: 60px;
+}
+
+.at-value-card {
+  padding: 25px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.at-value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.at-value-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.at-icon-small {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+
+.at-icon-small i {
+  font-size: 24px;
+}
+
+.at-value-card h3 {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.at-value-card p {
+  color: #444;
+}
+
+/* Color Variations */
+.at-blue {
+  background-color: #e3f2fd;
+}
+.at-blue i {
+  color: #1976d2;
+}
+
+.at-green {
+  background-color: #e8f5e9;
+}
+.at-green i {
+  color: #2e7d32;
+}
+
+.at-purple {
+  background-color: #f3e5f5;
+}
+.at-purple i {
+  color: #7b1fa2;
+}
+
+.at-amber {
+  background-color: #fff8e1;
+}
+.at-amber i {
+  color: #ff8f00;
+}
+
+.at-red {
+  background-color: #ffebee;
+}
+.at-red i {
+  color: #c62828;
+}
+
+.at-teal {
+  background-color: #e0f2f1;
+}
+.at-teal i {
+  color: #00695c;
+}
+
+/* Call to Action */
+.at-cta-section {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.at-cta-section h2 {
+  font-size: 1.8rem;
+  color: #1b5e20;
+  margin-bottom: 20px;
+}
+
+.at-cta-section p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.at-cta-button {
+  background-color: #1b5e20;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.at-cta-button:hover {
+  background-color: #0d4a12;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .at-intro h2 {
+    font-size: 2rem;
+  }
+  
+  .at-intro h3 {
+    font-size: 1.5rem;
+  }
+  
+  .at-featured-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .at-icon-container {
+    margin: 0 auto 20px;
+  }
+  
+  .at-featured-text h3 {
+    font-size: 1.5rem;
+  }
+  
+  .at-values-grid {
+    grid-template-columns: 1fr;
+  }
+}

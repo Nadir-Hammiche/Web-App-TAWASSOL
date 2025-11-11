@@ -1,0 +1,51 @@
+/* Presentation.module.css */
+.presentationContainer {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.presentationContainer h1,
+.presentationContainer h2 {
+  text-align: center;
+  color: #003366; /* Bleu foncé uniquement pour cette section */
+}
+
+.headerImage {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.separator {
+  border: none;
+  height: 2px;
+  background-color: #003366;
+  margin: 20px 0;
+}
+
+.statsTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.statsTable th {
+  background: #003366;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.statsTable th,
+.statsTable td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.statsTable td {
+  background: #f9f9f9;
+}
